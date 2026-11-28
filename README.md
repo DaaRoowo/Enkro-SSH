@@ -1,5 +1,7 @@
 # Enkro SSH
 
+[**Download Enkro SSH v1.1.2 for Windows (.zip)**](https://github.com/DaaRoowo/Enkro-SSH/releases/download/v1.1.2/Enkro-SSH-Windows.1.1.2.zip)
+
 Enkro SSH is a free Windows desktop app for managing SSH connections. Save multiple servers in one place, schedule recurring connections, and open an interactive terminal for any saved server with one click.
 
 It is designed for people who manage VPS instances, home servers, or other machines they access over SSH.
@@ -17,7 +19,7 @@ It is designed for people who manage VPS instances, home servers, or other machi
 
 ## Download and install
 
-Download the latest Windows ZIP from the **Releases** section of this repository.
+Download the installer ZIP from [Releases](https://github.com/DaaRoowo/Enkro-SSH/releases).
 
 1. Extract the ZIP to a folder.
 2. Open the extracted folder and run `run.exe`.
@@ -74,13 +76,21 @@ If a server's host key changes, Enkro SSH rejects the connection. Verify the new
 
 | File | Purpose |
 |---|---|
-| `SshOpiekun.cs` | Windows desktop application, connection scheduling, and SSH integration |
-| `Setup.cs` | Graphical Windows installer |
+| `EnkroSSH.cs` | Windows desktop application, connection scheduling, and SSH integration |
+| `EnkroSSH.Setup.cs` | Graphical Windows installer |
 | `Warunki.txt` | Terms shown by the installer |
 | `Instrukcja.txt` | Installation instructions included in the release ZIP |
 | `PuTTY-LICENCE.txt` | License notice for the bundled PuTTY Plink client |
 
 The Windows app is written in C# using Windows Forms. It uses PuTTY Plink for SSH connections.
+
+## Build from source
+
+On a 64-bit Windows machine, place PuTTY Plink 0.85 (`plink.exe`) from the
+[official PuTTY release](https://www.chiark.greenend.org.uk/~sgtatham/putty/releases/0.85.html)
+in the repository folder. Run `.\Build-Windows.ps1` from PowerShell. The script
+compiles the application and installer with the Windows .NET Framework
+compiler and creates the installer ZIP in `dist/`.
 
 ## Report a problem
 
