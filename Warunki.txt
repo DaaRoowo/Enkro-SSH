@@ -1,0 +1,6 @@
+Warunki korzystania z Enkro SSH
+
+1. Używaj aplikacji do połączeń z serwerami, do których masz uprawnienia. Przestrzegaj zasad dostawcy serwera.
+2. Przy dodawaniu serwera sprawdź odcisk klucza SSH przed zaakceptowaniem. Hasła są szyfrowane lokalnie przez Windows dla Twojego konta.
+3. Automatyczne połączenia zależą od dostępności komputera, sieci i serwera. Sprawdzaj wyniki prób w aplikacji.
+4. Aplikacja korzysta z klienta PuTTY Plink. Jego licencja jest dołączona w pliku PuTTY-LICENCE.txt.

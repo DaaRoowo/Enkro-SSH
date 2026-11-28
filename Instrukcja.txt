@@ -1,0 +1,11 @@
+Enkro SSH — instalacja w Windows
+
+1. Wypakuj archiwum ZIP.
+2. Uruchom run.exe.
+3. Przeczytaj i zaakceptuj warunki, a następnie wybierz Zainstaluj.
+
+Instalator tworzy skrót do Enkro SSH w menu Start. Automatyczne
+uruchamianie w tle możesz włączyć lub wyłączyć podczas instalacji.
+Do instalacji nie potrzeba konta administratora ani internetu.
+
+Paczka zawiera klienta PuTTY Plink i jego licencję.

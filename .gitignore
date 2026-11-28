@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.exe
+*.pdb
+*.zip
+
+# Local SSH settings and credentials
+servers.json
+servers.json.tmp
+*.known_hosts
+.env
+.env.*
+*.pfx
+*.pem
+*.ppk
+id_rsa
+id_ed25519
+Thumbs.db
